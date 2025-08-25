@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sum and Product of Array</title>
+</head>
+<body>
+    <h2>Sum and Product of an Array</h2>
+
+    <p>Open console (F12) to see results.</p>
+
+    <script>
+        function sumAndProduct(arr) {
+            let sum = 0;
+            let product = 1;
+
+            for (let i = 0; i < arr.length; i++) {
+                sum += arr[i];
+                product *= arr[i];
+            }
+
+            return { sum, product };
+        }
+
+        // Example array
+ let numbers = [1, 2, 3, 4, 5];
+        let result = sumAndProduct(numbers);
+
+        // Display in browser
+        document.write("Array: " + numbers + "<br>");
+        document.write("Sum: " + result.sum + "<br>");
+        document.write("Product: " + result.product + "<br>");
+
+        // Also log in console
+        console.log("Array:", numbers);
+        console.log("Sum:", result.sum);
+        console.log("Product:", result.product);
+    </script>
+</body>
+</html>
